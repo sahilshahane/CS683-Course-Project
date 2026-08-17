@@ -441,7 +441,7 @@ private:
   // ADDED: LRU with alternate path priority
   // uop_cache_t::iterator EvictLRU_AlternatePath(uop_cache_t::iterator begin, uop_cache_t::iterator end)
   // {
-    // Check if any alternate path prefetch entries exist in this set
+  //   // Check if any alternate path prefetch entries exist in this set
   //   bool has_alternate_path = std::any_of(begin, end,
   //     [](const uop_cache_entry_t& entry) {
   //       return entry.alternate_path_prefetch;
@@ -457,7 +457,7 @@ private:
   //           return a.alternate_path_prefetch;  // Evict 'a' if it has alternate bit
   //         }
   //       }
-        // Among same category (both alternate or both regular), use LRU
+  //       // Among same category (both alternate or both regular), use LRU
   //       return a.last_used < b.last_used;
   //     });
   // }
